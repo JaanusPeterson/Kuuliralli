@@ -1,8 +1,7 @@
 /*
  * Nimetus: Kuuliralli
  * Kirjeldus: Kolme mängijaga kuulilabürindi juhtimisprogramm
- * Autorid: Jaanus Peterson, Sander Ruut,
- *          Martin Sillandi, Georg Linnamägi
+ * Autor: Jaanus Peterson
  * Õppeaine: Mehhatroonikasüsteemid (EMV5120)
  * Kuupäev: 27.11.2026
  * Versioon: v1.0
